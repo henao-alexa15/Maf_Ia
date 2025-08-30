@@ -39,8 +39,8 @@ if errorlevel 1 (
 
 REM Instalar dependencias
 echo [4/5] Instalando dependencias...
-pip install --upgrade pip
-pip install -r requirements.txt
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
 if errorlevel 1 (
     echo ERROR: No se pudieron instalar las dependencias
     echo Verifica que requirements.txt existe y es válido
@@ -79,7 +79,7 @@ echo ========================================
 echo.
 
 REM Ejecutar la aplicación
-streamlit run streamlit_app.py --server.port 8501 --server.headless true
+python -m streamlit run streamlit_app.py --server.port 8501 --server.headless true
 
 REM Si llegamos aquí, la aplicación se cerró
 echo.
